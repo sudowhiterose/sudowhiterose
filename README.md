@@ -17,7 +17,7 @@
 [PRIMARY INFORMATION]
 ----------------------------------------------------------------------------------
 OS       : Void Linux + i3wm
-Languages: Go, Python, Bash
+Languages: Go, Python, Bash, C#, sql
 Related Technologies : Docker, GH Actions, PostgreSQL, Git, Linux
 in the process of learning: (Redis, K8s, Grafana, Kafka, gRPC, Prometheus)
 ----------------------------------------------------------------------------------
